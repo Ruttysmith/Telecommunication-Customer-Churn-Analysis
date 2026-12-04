@@ -13,7 +13,7 @@
 
 ## Project Dashboard
 
-![Telecommunication Customer Churn Analysis | Power BI Dashboard](image/telecom-churn-dashboard.png)
+![Telecommunication Customer Churn Dashboard](Image/telecom-churn-dashboard.png)
 
 
 ## 1. Project Overview
