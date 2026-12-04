@@ -358,7 +358,7 @@ The dashboard enables users to interactively filter and explore subscriber churn
 
 ## 11. Dashboard Preview
 
-![Telecommunication-Customer-Churn Analysis](image/telecom-churn-dashboard.png)
+![Telecommunication Customer Churn Analysis | Power BI](image/telecom-churn-dashboard.png)
 
 ## 12. Additional Analytical Insights
 
