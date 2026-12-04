@@ -1,5 +1,21 @@
 # Telecommunication Customer Churn Analysis | Power BI
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/DAX-3979B9?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20Query-1686A8?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-8055B5?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Business%20Intelligence-D17A32?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Visualization-168D9B?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Customer%20Churn%20Analysis-555B66?style=for-the-badge&logoColor=white" />
+</p>
+
+## Project Dashboard
+
+![Telecommunication Churn Dashboard](image/telecom-churn-dashboard.png)
+
+
 ## 1. Project Overview
 
 This project focuses on analyzing customer churn for **Wavelink Telecom**, a Nigerian mobile network operator, using Microsoft Power BI.
@@ -356,11 +372,7 @@ The Power BI dashboard is organized into key analytical sections:
 
 The dashboard enables users to interactively filter and explore subscriber churn across different customer segments.
 
-## 11. Dashboard Preview
-
-![Telecommunication Customer Churn Analysis | Power BI](image/telecom-churn-dashboard.png)
-
-## 12. Additional Analytical Insights
+## 11. Additional Analytical Insights
 
 Beyond identifying which customer groups have the highest churn, the project highlights several opportunities for deeper investigation:
 
@@ -372,7 +384,7 @@ Beyond identifying which customer groups have the highest churn, the project hig
 
 These opportunities can help management move from reporting historical churn to developing a proactive customer retention strategy.
 
-## 13. Conclusion
+## 12. Conclusion
 
 This project demonstrates how Power BI can transform raw telecommunications data into meaningful business insights.
 
